@@ -6,15 +6,10 @@ class BaseStats:
         self.hp = float(hp)
         self.estamina_max = float(estamina)
         self.estamina = float(estamina)
-        
-        # En tiempo real, la velocidad define el multiplicador de movimiento (píxeles/frame)
         self.velocidad = float(velocidad)  
-        
-        # Nuevos stats para el combate Hack & Slash
         self.dano_ataque = float(dano_ataque) 
-        self.cadencia_ataque = float(cadencia_ataque)  # Tiempo de enfriamiento entre hachazos (segundos)
+        self.cadencia_ataque = float(cadencia_ataque) 
 
-    # --- MODIFICADORES DE ESTADO ---
     def recibirDanio(self, cantidad):
         self.hp = max(0.0, self.hp - cantidad)
         
@@ -30,11 +25,9 @@ class BaseStats:
     def recuperarEstamina(self, cantidad):
         self.estamina = min(self.estamina_max, self.estamina + cantidad)
 
-    # --- CONSULTAS ---
     def estaVivo(self):
         return self.hp > 0
 
-    # --- GETTERS ---
     def getHP(self):
         return self.hp
 

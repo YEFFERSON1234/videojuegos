@@ -1,10 +1,7 @@
 # grafica/base_grafica.py
 
 class BaseGrafica:
-    """
-    Almacena el estado visual puro de una entidad en 2D.
-    Guarda posición, dimensiones, color de respaldo, transparencia y dirección.
-    """
+ 
     def __init__(self, x, y, ancho, alto):
         self.x = float(x)
         self.y = float(y)
@@ -15,7 +12,6 @@ class BaseGrafica:
         self.alfa = 255              # Opacidad (0 a 255)
         self.mirando_derecha = True  # Determina si el sprite debe voltearse
 
-    # --- SETTERS ---
     def set_xy(self, x, y):
         self.x = float(x)
         self.y = float(y)
@@ -33,7 +29,6 @@ class BaseGrafica:
     def set_mirando_derecha(self, estado):
         self.mirando_derecha = bool(estado)
 
-    # --- GETTERS ---
     def get_x(self): return self.x
     def get_y(self): return self.y
     def get_ancho(self): return self.ancho

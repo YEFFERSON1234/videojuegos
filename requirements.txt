@@ -1,0 +1,5 @@
+﻿packaging==26.3
+pygame==2.6.1
+setuptools==83.0.0
+svgelements==1.9.6
+wheel==0.47.0
